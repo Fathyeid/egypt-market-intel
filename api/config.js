@@ -1,0 +1,1 @@
+module.exports = (req, res) => { res.setHeader('Cache-Control', 's-maxage=300'); res.status(200).json({ supabase_url: process.env.SUPABASE_URL || null, anon_key: process.env.SUPABASE_ANON_KEY || null }); };
