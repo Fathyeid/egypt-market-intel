@@ -1,0 +1,27 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Egypt Market Intelligence</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--navy:#12285a;--gold:#c8962b;--blue:#1769c2;--bg:#f4f6f9;--line:#dfe4ec}
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Tahoma,Arial,sans-serif;background:var(--bg);color:#1c2433}
+header{background:#fff;border-bottom:3px solid var(--gold);display:flex;align-items:center;gap:12px;padding:10px 16px;position:sticky;top:0;z-index:5}
+header h1{font-size:18px;margin:0;color:var(--navy);flex:1}
+button,select{font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wrap{display:flex;min-height:calc(100vh - 60px)}nav{width:230px;background:#fff;border-inline-end:1px solid var(--line);padding:8px}
+nav a{display:block;padding:10px 12px;border-radius:6px;color:var(--navy);text-decoration:none;font-size:14px}
+nav a.on,nav a:hover{background:#eaf0fb;font-weight:600}main{flex:1;padding:16px;min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.card b{display:block;font-size:26px;color:var(--navy)}
+.card.sea b{color:var(--blue)}.card.key b{color:var(--gold)}.card small{color:#667}
+.na{background:#fff8e6;border:1px dashed var(--gold);border-radius:10px;padding:16px;margin:10px 0}
+.na h3{margin:0 0 6px;color:var(--navy)}.src{font-size:12px;color:#667;margin:6px 0}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:13px}th{background:var(--navy);color:#fff;text-align:start;padding:8px;position:sticky;top:0}
+td{padding:7px 8px;border-bottom:1px solid var(--line)}.tw{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+#map{height:460px;border-radius:10px;border:1px solid var(--line);margin-bottom:12px}
+input{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px}
+@media(max-width:800px){.wrap{flex-direction:column}nav{width:100%;display:flex;overflow-x:auto}nav a{white-space:nowrap}}
+</style></head><body>
+<header><h1 id="ttl"></h1><span class="src" id="stat"></span><button id="lang">EN</button></header>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/app.js"></script></body></html>
