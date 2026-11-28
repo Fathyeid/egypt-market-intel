@@ -19,9 +19,12 @@ table{width:100%;border-collapse:collapse;background:#fff;font-size:13px}th{back
 td{padding:7px 8px;border-bottom:1px solid var(--line)}.tw{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px}
 #map{height:460px;border-radius:10px;border:1px solid var(--line);margin-bottom:12px}
 input{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px}
+@media print{header,nav,button,input,select{display:none!important}.tw{max-height:none!important;overflow:visible!important}}
 @media(max-width:800px){.wrap{flex-direction:column}nav{width:100%;display:flex;overflow-x:auto}nav a{white-space:nowrap}}
 </style></head><body>
 <header><h1 id="ttl"></h1><span class="src" id="stat"></span><button id="lang">EN</button></header>
 <div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="js/app.js"></script></body></html>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/app.js"></script><script src="js/v04.js"></script></body></html>
